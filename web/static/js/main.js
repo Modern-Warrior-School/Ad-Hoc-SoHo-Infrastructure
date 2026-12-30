@@ -1,6 +1,8 @@
 // ==========================
 // Tactical Dashboard - main.js
 // ==========================
+// Last Updated: 29 Dec 2026
+
 document.addEventListener("DOMContentLoaded", function () {
     // ==========================
     // ACTIVITY LOG BUFFER
@@ -270,9 +272,10 @@ function initFooterDynamic() {
                     { text: 'Validate Config', href: '#validate-config' },
                     { text: 'Health Check', href: '#health' },
                     { text: 'Performance Metrics', href: '#performance' },
-                    { text: 'Emergency Wipe', href: '#data-wipe' },
                     { text: 'Reboot Cluster', href: '#reboot-cluster' },
-                    { text: 'Activity Log', href: '#activity-log' }
+                    { text: 'Activity Log', href: '#activity-log' },
+                    // Add a spacer with red dashed horizontal divider (or appropriate border) with words to the effect of "Danger Zone" (to borrow from GitHub's familiar language and syntax) as well as a authenticated confirmation modal for the emergency wipe below
+                    { text: 'Emergency Wipe', href: '#data-wipe'}
                 ]; break;
         }
         links.forEach(link => {

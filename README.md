@@ -1,20 +1,22 @@
-# Portable Pi 5 Cluster Server
+# On-Demand Ad Hoc Infastructure
 ![License](https://img.shields.io/badge/license-MIT-green)
+*Last Updated: 29 Dec 2026*
 
-
-A portable, field-deployable emergency communications cluster built on Raspberry Pi 5 nodes, featuring PXE booting, modular overlays, mesh networking, RF monitoring, and GPS-based time synchronization.
+A portable, field-deployable emergency communications cluster built on intentionally repurposed consumer-grade electronics, featuring optional centralized command and control, modular overlays, mesh networking, RF monitoring, GPS-based time synchronization, secure data transfer and retention, near-real-time security/situational awareness monitoring, and intelligent resource prioritization.
 
 This project is in active early development. Some architectural decisions are still evolving, but all current functionality, tooling, and documentation are represented here without omission.
 
 ## 📌 Project Status
 
-Development Stage: Early / Iterative
+Development Stage: **Major Changes in Progress**
 
 Focus: Emergency communications, rapid deployment, portability
 
-Philosophy: Document everything that exists, even if it may change
+Philosophy: **Document everything that exists, even if it may change**
 
-No design decisions have been artificially “locked in” yet. This README represents the current reality, not a finalized specification.
+No design decisions have been artificially “locked in” yet. This README represents the current reality, (or atleast that which I remember to properly document) not a finalized specification.
+
+**Latest intention is to branch out from the RPI-centric architecture in favor of more widely available and adaptable consumer-grade hardware such are repurposed personal computing devices (laptops/desktops, android smartphones, SoHo networking equipment, etc). As such, much of this documntation may still reflect previous ideology, but should be readily adaptable to the new use case.**
 
 ## 📚 Table of Contents
 

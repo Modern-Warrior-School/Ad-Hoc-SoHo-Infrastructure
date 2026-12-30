@@ -1,13 +1,13 @@
 from datetime import datetime
 # Single source of truth for dashboard metadata
 DASHBOARD_CONFIG = {
-    "BUILD_VERSION": "v0.2.0",
-    "BUILD_DATE": "6 Jan 2026",
+    "BUILD_VERSION": "v0.2.1",
+    "BUILD_DATE": "29 Dec 2026",
     "BUILD_HASH": "mws-dbe79b8c7f1",
     "BUILD_PROFILE": "Field Portable",
     "CLUSTER_ID": "A9F3",
     "SERVER_START_TIME": datetime.utcnow(), # uptime calculation reference
-    "OPERATING_MODE": "Exercise",
+    "OPERATING_MODE": "Demo",
     "MISSION_PROFILE": "Low Visibility",
     "DATA_CLASSIFICATION": "Sensitive"
 }
